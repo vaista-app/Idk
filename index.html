@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4f1ea">
+<title>SAHUR — More Than Just Clothes</title>
+<meta name="description" content="Discover SAHUR — a clothing and streetwear store for everyday style. Explore graphic T-shirts, oversized tees, essentials and new collections.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="application-name" content="SAHUR">
+<meta name="author" content="SAHUR">
+<link rel="canonical" href="https://sahurstore.pages.dev/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SAHUR">
+<meta property="og:title" content="SAHUR — More Than Just Clothes">
+<meta property="og:description" content="Discover SAHUR — clothing and streetwear for your everyday mood. Explore graphic T-shirts, oversized tees and essentials.">
+<meta property="og:url" content="https://sahurstore.pages.dev/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SAHUR — More Than Just Clothes">
+<meta name="twitter:description" content="Clothing and streetwear for your everyday mood. Explore SAHUR collections.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sahurstore.pages.dev/#website",
+      "url": "https://sahurstore.pages.dev/",
+      "name": "SAHUR",
+      "alternateName": "SAHUR Store",
+      "description": "SAHUR clothing and streetwear store."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://sahurstore.pages.dev/#organization",
+      "name": "SAHUR",
+      "alternateName": "SAHUR Store",
+      "url": "https://sahurstore.pages.dev/",
+      "description": "SAHUR is a clothing brand offering graphic T-shirts, oversized tees and everyday essentials."
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --cream:#f4f1ea;--paper:#fffdf8;--ink:#171717;--muted:#77746e;
+  --blue:#2457e8;--lime:#c7f000;--orange:#ff6b35;--sky:#a9d8f5;
+  --line:rgba(23,23,23,.12);--radius:24px;--shadow:0 14px 40px rgba(23,23,23,.08);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif}
+button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+.announcement{height:34px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;letter-spacing:.02em}
+.announcement span{color:var(--lime);margin-right:8px}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(244,241,234,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{max-width:1440px;margin:auto;min-height:78px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.wordmark{font-size:clamp(30px,4vw,43px);font-weight:1000;letter-spacing:-.085em;line-height:1;transform:skew(-7deg);display:inline-block}
+.nav-links{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:700}
+.nav-links a{padding:11px 16px;border-radius:30px;transition:.2s}
+.nav-links a:hover,.nav-links a.active{background:var(--ink);color:white}
+.nav-actions{display:flex;align-items:center;gap:16px}
+.icon-btn{border:0;background:transparent;color:var(--ink);font-size:23px;padding:8px;position:relative}
+.cart-count{position:absolute;right:0;top:0;background:var(--ink);color:white;border-radius:50%;font-size:10px;width:19px;height:19px;display:grid;place-items:center;font-weight:800}
+.menu-btn{display:none}
+.hero{max-width:1440px;margin:auto;padding:42px 5% 20px;min-height:560px;display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:20px;overflow:hidden;position:relative}
+.hero-copy{position:relative;z-index:2;padding:25px 0}
+.eyebrow{font-size:13px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow:after{content:"";height:2px;background:var(--ink);width:130px}
+.hero h1{font-size:clamp(76px,12vw,158px);line-height:.78;letter-spacing:-.105em;margin:24px 0 18px;font-weight:1000;transform:skew(-5deg);white-space:nowrap}
+.hero-sub{font-size:clamp(24px,3vw,38px);font-weight:800;letter-spacing:-.06em;margin:0 0 28px}
+.scribble{color:var(--blue);font-weight:1000;font-size:45px;display:block;line-height:.4;margin-left:70px;transform:rotate(-4deg)}
+.primary-btn{display:inline-flex;align-items:center;gap:18px;background:var(--ink);color:#fff;border:0;border-radius:40px;padding:16px 25px;font-size:15px;font-weight:800;transition:.2s}
+.primary-btn:hover{background:var(--blue);transform:translateY(-2px)}
+.hero-art{height:470px;position:relative;display:flex;align-items:center;justify-content:center;min-width:0}
+.hero-campaign{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:28px}
+.model{position:absolute;bottom:-15px;width:min(47%,330px);height:92%;object-fit:cover;object-position:center top;border-radius:170px 170px 18px 18px;filter:saturate(.86)}
+.model.one{left:8%;transform:rotate(-4deg)}
+.model.two{right:5%;height:83%;width:min(44%,300px);transform:rotate(4deg);object-position:center top}
+.doodle{position:absolute;font-size:64px;font-weight:1000;z-index:3;line-height:1}
+.crown{left:0;top:24px;color:var(--blue);transform:rotate(-15deg)}
+.star{left:46%;bottom:48px;color:var(--lime);font-size:75px}
+.side-note{right:0;top:38%;font-size:18px;line-height:1.05;font-weight:1000;transform:rotate(8deg);z-index:4}
+.colour-panel{max-width:1340px;margin:0 auto 42px;padding:24px 28px;background:rgba(255,253,248,.82);border:1px solid rgba(23,23,23,.06);border-radius:28px;display:grid;grid-template-columns:180px repeat(6,1fr);gap:22px;align-items:center;box-shadow:0 8px 30px rgba(23,23,23,.035)}
+.colour-title{font-size:28px;font-weight:1000;letter-spacing:-.07em;line-height:.95;border-right:1px solid var(--line);padding:8px 20px 8px 0}
+.swatch{height:54px;border-radius:17px;margin-bottom:9px;border:1px solid rgba(0,0,0,.08)}
+.swatch-label{font-size:12px;font-weight:800}.swatch-code{font-size:11px;color:var(--muted);margin-top:3px}
+.section{max-width:1340px;margin:0 auto;padding:18px 5% 65px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}
+.kicker{font-size:11px;font-weight:900;letter-spacing:.2em;color:var(--blue);text-transform:uppercase}
+.section h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.075em;margin:7px 0 0;font-weight:1000}
+.text-link{font-size:13px;font-weight:900;border-bottom:2px solid var(--ink);padding-bottom:5px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 22px}
+.filter{border:1px solid var(--line);background:transparent;padding:10px 17px;border-radius:30px;font-size:12px;font-weight:800}
+.filter.active,.filter:hover{background:var(--ink);color:#fff}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product-card{min-width:0;cursor:pointer}
+.product-image{height:340px;border-radius:22px;overflow:hidden;position:relative;background:#e7e2d8;display:flex;align-items:center;justify-content:center}
+.product-image img{width:100%;height:100%;object-fit:contain;transition:transform .45s;padding:10px}
+.product-card:hover .product-image img{transform:scale(1.025)}
+.tag{position:absolute;top:13px;left:13px;background:var(--lime);color:var(--ink);font-size:10px;font-weight:1000;padding:8px 11px;border-radius:20px;text-transform:uppercase}
+.product-info{display:flex;justify-content:space-between;gap:12px;padding:13px 2px}
+.product-name{font-size:14px;font-weight:900}.product-desc{font-size:11px;color:var(--muted);margin-top:5px}.price{font-size:14px;font-weight:900;white-space:nowrap}
+.promo{margin:12px 5% 70px;max-width:1340px;margin-left:auto;margin-right:auto;background:var(--lime);border-radius:28px;min-height:220px;padding:35px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}
+.promo h2{font-size:clamp(36px,6vw,72px);line-height:.88;letter-spacing:-.08em;margin:0;font-weight:1000}.promo p{font-size:13px;font-weight:800;max-width:280px;line-height:1.5}.promo-mark{font-size:clamp(80px,15vw,180px);font-weight:1000;letter-spacing:-.12em;transform:rotate(-12deg)}
+.footer{background:var(--ink);color:white;padding:48px 5% 25px}
+.footer-inner{max-width:1340px;margin:auto;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.footer .wordmark{font-size:42px}.footer p{color:#aaa;font-size:12px;line-height:1.6}.footer-links{display:flex;gap:22px;font-size:12px;font-weight:700}.copyright{max-width:1340px;margin:35px auto 0;padding-top:18px;border-top:1px solid #393939;color:#999;font-size:10px}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;opacity:0;pointer-events:none;transition:.25s}
+.overlay.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;z-index:50;right:0;top:0;height:100dvh;width:min(430px,100%);background:var(--paper);padding:25px;transform:translateX(105%);transition:.3s;display:flex;flex-direction:column}
+.drawer.show{transform:none}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:17px}
+.drawer h3{font-size:26px;letter-spacing:-.06em;margin:0}.close{border:0;background:transparent;font-size:26px}
+.cart-items{overflow:auto;flex:1;padding:14px 0}
+.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.cart-row img{width:76px;height:86px;object-fit:cover;border-radius:12px}
+.cart-row strong{font-size:13px}.cart-row small{display:block;color:var(--muted);margin-top:5px}
+.qty{display:flex;align-items:center;gap:9px;margin-top:8px}.qty button{border:1px solid var(--line);background:white;border-radius:50%;width:24px;height:24px}
+.cart-bottom{border-top:1px solid var(--line);padding-top:18px}.total{display:flex;justify-content:space-between;font-weight:1000;margin-bottom:15px}
+.full{width:100%;justify-content:center}
+.empty{color:var(--muted);text-align:center;padding:50px 10px;font-size:14px}
+.modal{position:fixed;z-index:60;inset:0;display:none;place-items:center;padding:18px}
+.modal.show{display:grid}.modal-card{background:var(--paper);border-radius:25px;max-width:760px;width:100%;max-height:90dvh;overflow:auto;position:relative;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--shadow)}
+.modal-card>img{width:100%;height:100%;min-height:440px;object-fit:contain;background:#eee9df;border-radius:25px 0 0 25px}
+.modal-content{padding:35px 28px}.modal-content h2{font-size:34px;letter-spacing:-.07em;line-height:1;margin:12px 0}.modal-content p{color:var(--muted);font-size:13px;line-height:1.6}
+.size-list{display:flex;gap:8px;margin:12px 0 22px}.size-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:transparent;font-size:12px;font-weight:900}.size-btn.selected{background:var(--ink);color:#fff}
+.search-box{display:none;max-width:1340px;margin:0 auto;padding:0 5% 18px}.search-box.show{display:block}.search-box input{width:100%;padding:14px 18px;border:1px solid var(--line);border-radius:25px;background:var(--paper);outline:none}
+.toast{position:fixed;z-index:80;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:13px 20px;border-radius:30px;font-size:12px;font-weight:800;opacity:0;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.nav{padding:0 4%;min-height:68px}.nav-links{gap:7px}.nav-links a{padding:10px;font-size:13px}.hero{padding:25px 4%;min-height:470px}.hero-art{height:390px}.hero-campaign{object-fit:cover}.colour-panel{margin:0 4% 35px;grid-template-columns:140px repeat(3,1fr);gap:15px}.colour-title{grid-row:span 2}.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:330px}}
+@media(max-width:620px){.announcement{font-size:10px}.nav{min-height:64px}.wordmark{font-size:32px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--cream);padding:15px 5% 22px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{text-align:center}.nav-actions{gap:7px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:30px 5% 10px;min-height:0}.hero-copy{padding:12px 0 0}.hero h1{font-size:clamp(78px,22vw,126px);margin:20px 0 15px}.hero-sub{font-size:27px}.hero-art{height:auto;aspect-ratio:16/10;margin-top:5px}.hero-campaign{border-radius:20px;object-fit:cover}.model{width:44%;height:90%}.model.two{width:42%;height:82%}.doodle{font-size:43px}.side-note{font-size:14px}.colour-panel{padding:18px;margin:10px 4% 28px;grid-template-columns:repeat(3,1fr);gap:14px}.colour-title{grid-column:1/-1;grid-row:auto;border:0;border-bottom:1px solid var(--line);padding:0 0 12px;font-size:25px}.swatch{height:42px;border-radius:13px}.swatch-label{font-size:11px}.swatch-code{font-size:10px}.section{padding:15px 4% 45px}.section h2{font-size:39px}.product-grid{gap:12px}.product-image{height:clamp(190px,58vw,290px);border-radius:17px}.product-name,.price{font-size:12px}.product-desc{font-size:10px}.promo{margin:0 4% 45px;padding:25px 6%;min-height:170px;border-radius:22px}.promo p{max-width:190px;font-size:11px}.promo-mark{font-size:75px}.footer{padding:35px 5% 20px}.modal-card{grid-template-columns:1fr;max-width:420px}.modal-card>img{height:300px;min-height:0;object-fit:contain;border-radius:25px 25px 0 0}.modal-content{padding:23px}.modal-content h2{font-size:29px}}
+
+/* SAHUR page views + product pricing */
+.page-view{display:none;min-height:55vh}.page-view.active{display:block}
+.product-card{min-width:0;display:flex;flex-direction:column}
+.product-image{width:min(100%,var(--card-box-width,var(--product-box-width,400px)));height:auto!important;min-height:0;max-height:var(--card-box-height,var(--product-box-height,500px));aspect-ratio:var(--card-box-ratio,var(--product-box-ratio,4 / 5));border-radius:0!important;overflow:hidden;position:relative;background:#e7e2d8;margin:0 auto}
+.product-image img{display:block;width:100%;height:100%;max-height:none;object-fit:var(--card-image-fit,var(--product-image-fit,cover));padding:0!important;transition:transform .45s}
+.product-image .tag{z-index:2}
+.home-featured{padding-top:22px}
+.featured-empty{padding:28px 18px;border:1px dashed var(--line);color:var(--muted);font-size:13px;text-align:center}
+:root{--product-box-width:400px;--product-box-height:500px;--product-box-ratio:4 / 5;--product-image-fit:cover}
+.product-info{align-items:flex-start}.price-stack{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;text-align:right}
+.price-current{font-size:14px;font-weight:1000;white-space:nowrap}.price-compare{font-size:12px;color:var(--muted);text-decoration:line-through;white-space:nowrap}.discount-badge{display:inline-block;background:var(--lime);color:var(--ink);font-size:10px;font-weight:1000;padding:5px 7px;text-transform:uppercase;white-space:nowrap}
+.page-heading{max-width:1340px;margin:0 auto;padding:42px 5% 8px}.page-heading h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.08em;line-height:.95;margin:8px 0 12px;font-weight:1000}.page-heading p{color:var(--muted);font-size:13px}
+.product-detail{max-width:1240px;margin:25px auto 70px;padding:0 5%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:48px;align-items:start}.detail-image{background:#e7e2d8;display:flex;align-items:center;justify-content:center;min-height:300px}.detail-image img{display:block;width:100%;height:auto;max-height:720px;object-fit:contain}.detail-copy{padding:18px 0}.detail-copy h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.075em;line-height:.98;margin:12px 0}.detail-copy p{font-size:14px;line-height:1.7;color:var(--muted)}
+.cart-page{max-width:1100px;margin:20px auto 75px;padding:0 5%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(270px,.8fr);gap:35px}.cart-page-items,.order-summary{background:var(--paper);padding:22px;border:1px solid var(--line)}.cart-page-items .cart-row{grid-template-columns:90px 1fr auto}.cart-page-items .cart-row img{width:90px;height:105px;object-fit:contain;border-radius:0;background:#eee9df}.order-summary h2{font-size:24px;letter-spacing:-.05em;margin:0 0 20px}.summary-line{display:flex;justify-content:space-between;gap:12px;margin:12px 0;font-size:13px}.summary-total{border-top:1px solid var(--line);padding-top:15px;margin-top:18px;font-size:17px;font-weight:1000}.coupon-box{margin:20px 0;padding:16px;background:#f4f1ea}.coupon-box label{display:block;font-size:12px;font-weight:900;margin-bottom:9px}.coupon-entry{display:flex;gap:7px}.coupon-entry input{min-width:0;flex:1;border:1px solid var(--line);padding:12px;background:white;outline:none;text-transform:uppercase}.coupon-entry button{border:0;background:var(--ink);color:white;padding:0 16px;font-size:12px;font-weight:900}.coupon-message{font-size:11px;margin:9px 0 0;color:var(--muted);line-height:1.5}.coupon-message.success{color:#287344}.coupon-message.error{color:#b42318}.page-empty{padding:55px 15px;text-align:center;color:var(--muted)}.page-empty h2{color:var(--ink)}
+@media(max-width:700px){.product-detail,.cart-page{grid-template-columns:1fr;gap:18px;margin-top:10px}.detail-copy{padding:5px 0}.cart-page{padding:0 4%}.cart-page-items,.order-summary{padding:15px}.page-heading{padding:30px 4% 8px}.product-info{gap:7px}.price-stack{gap:5px}.price-current{font-size:12px}.price-compare{font-size:10px}}
+
+/* SAHUR navigation: frosted-glass menu + visible current-page state */
+.nav{position:relative}
+.nav-links a{border-radius:0;background:transparent;color:var(--ink);-webkit-tap-highlight-color:transparent;outline:none}
+.nav-links a:focus:not(:focus-visible){outline:none}
+.nav-links a.active{background:var(--ink);color:#fff;border-radius:12px}
+@media (hover:hover) and (pointer:fine){.nav-links a:hover:not(.active){background:rgba(23,23,23,.055);color:var(--ink)}}
+@media(max-width:620px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;margin:0;padding:10px 5% 16px;flex-direction:column;align-items:stretch;gap:0;background:rgba(244,241,234,.98);-webkit-backdrop-filter:blur(18px) saturate(120%);backdrop-filter:blur(18px) saturate(120%);border-top:1px solid rgba(255,255,255,.75);border-bottom:1px solid rgba(23,23,23,.12);box-shadow:0 16px 30px rgba(23,23,23,.08)}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;width:100%;padding:15px 12px;text-align:center;border:0;border-bottom:1px solid rgba(23,23,23,.075);border-radius:0;background:transparent;color:var(--ink);font-size:14px}
+  .nav-links a:last-child{border-bottom:0}
+  .nav-links a:hover:not(.active),.nav-links a:active:not(.active){background:rgba(23,23,23,.055);color:var(--ink)}
+  .nav-links a.active{background:var(--ink);color:#fff;border-radius:12px;border-bottom-color:transparent;box-shadow:0 4px 14px rgba(23,23,23,.13)}
+}
+
+
+/* Responsive desktop product cards */
+@media (min-width:901px){
+  .product-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));}
+  .product-card{width:100%;min-width:0;}
+  .product-image{width:100%;max-height:none;}
+}
+
+
+/* Full-width green SAHUR offer strip — continuous right-to-left flow */
+.offer-marquee{width:100%;max-width:none;margin:0;background:var(--lime);color:var(--ink);overflow:hidden;}
+.offer-marquee-inner{width:100%;overflow:hidden;padding:21.56px 0;}
+.offer-marquee-track{display:flex;width:max-content;animation:offerMoveLeft 22s linear infinite;will-change:transform;}
+.offer-marquee-copy{display:block;flex:0 0 auto;padding-right:64px;white-space:nowrap;font-size:clamp(18.62px,2.058vw,26.46px);font-weight:1000;letter-spacing:.07em;text-transform:uppercase;color:var(--ink);}
+@keyframes offerMoveLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.offer-marquee-track{animation:none;transform:none;}}
+@media(max-width:620px){.offer-marquee-inner{padding:18.62px 0;}.offer-marquee-copy{font-size:16.66px;padding-right:41.16px;}}
+
+
+/* Responsive product boxes for device rotation */
+@media (max-width: 900px) and (orientation: portrait) {
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-card { min-width: 0; }
+  .product-image {
+    width: 100%;
+    max-width: none;
+    height: auto !important;
+    max-height: none;
+    aspect-ratio: 4 / 5;
+  }
+}
+@media (max-width: 900px) and (orientation: landscape) {
+  .product-grid { grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); }
+  .product-card { min-width: 0; }
+  .product-image {
+    width: 100%;
+    max-width: none;
+    height: auto !important;
+    max-height: none;
+    aspect-ratio: 5 / 4;
+  }
+}
+@media (min-width: 901px) {
+  .product-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+  .product-image { width: 100%; max-width: none; height: auto !important; max-height: none; }
+}
+
+</style>
+</head>
+<body>
+<div class="announcement"><span>✦</span> FREE SHIPPING ON ORDERS OVER ৳2000!</div>
+<header class="site-header">
+  <nav class="nav">
+    <a href="#" class="wordmark">SAHUR</a>
+    <div class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home" data-page="home">Home</a>
+      <a href="#shop" data-page="shop" data-nav-filter="T-shirt">T-shirt</a>
+      <a href="#shop" data-page="shop" data-nav-filter="Hoodie">Hoodie</a>
+      <a href="#shop" data-page="shop" data-nav-filter="Shirt">Shirt</a>
+      <a href="#shop" data-page="shop" data-nav-filter="Sweatshirt">Sweatshirt</a>
+      <a href="#collections" data-page="collections">Collections</a>
+    </div>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button type="button" class="icon-btn" id="cartToggle" aria-label="Shopping bag"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="cart-count" id="cartCount">0</span></button>
+      <button type="button" class="icon-btn menu-btn" id="menuToggle" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+  <div class="search-box" id="searchBox"><input id="searchInput" type="search" placeholder="Search tees, graphics, collections..."></div>
+</header>
+
+<main>
+<div class="page-view active" id="page-home" data-view="home">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">WEAR YOUR VIBE</div>
+    <h1>SAHUR</h1>
+    <p class="hero-sub">More Than Just Clothes.</p>
+    <span class="scribble">〰〰〰</span>
+    <a href="#shop" class="primary-btn">Shop the Collection <span>⟶</span></a>
+  </div>
+  <div class="hero-art" aria-label="SAHUR streetwear campaign">
+    <img class="hero-campaign" src="sahur-hero.png" alt="SAHUR campaign featuring two models wearing SAHUR graphic T-shirts">
+  </div>
+</section>
+<section class="section home-featured" id="homeFeaturedSection">
+  <div class="section-head"><div><div class="kicker">PICKED FOR YOU</div><h2>Featured pieces<span style="color:var(--blue)">.</span></h2></div><a class="text-link" href="#shop">SHOP ALL ⟶</a></div>
+  <div class="product-grid" id="homeProductGrid"><p class="featured-empty">Featured products will appear here.</p></div>
+</section>
+</div>
+
+<div class="page-view" id="page-shop" data-view="shop">
+<div class="page-heading"><div class="kicker">THE SAHUR STORE</div><h1>Shop all pieces<span style="color:var(--blue)">.</span></h1><p>Find your everyday uniform.</p></div>
+<section class="section" id="shop">
+  <div class="filters" id="filters">
+    <button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Graphic">Graphic tees</button><button class="filter" data-filter="Essential">Essentials</button><button class="filter" data-filter="Oversized">Oversized</button>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+</div>
+
+<div class="page-view" id="page-collections" data-view="collections">
+<div class="page-heading"><div class="kicker">SAHUR COMMUNITY</div><h1>Collections<span style="color:var(--blue)">.</span></h1><p>Good fits. Good energy.</p></div>
+<section class="promo" id="collections">
+  <div><div class="kicker" style="color:var(--ink)">SAHUR COMMUNITY</div><h2>MAKE ROOM<br>FOR YOURSELF.</h2><p>Good fits. Good energy. Your everyday uniform starts here.</p><a href="#shop" class="primary-btn">Explore the drop <span>⟶</span></a></div>
+  <div class="promo-mark">S!</div>
+</section>
+</div>
+
+<div class="page-view" id="page-product" data-view="product"><div id="productDetailMount"></div></div>
+<div class="page-view" id="page-cart" data-view="cart"><div class="page-heading"><div class="kicker">YOUR SELECTION</div><h1>Your bag<span style="color:var(--blue)">.</span></h1><p>Review your pieces before checkout.</p></div><div id="cartPageMount"></div></div>
+<div class="page-view" id="page-about" data-view="about"><div class="page-heading"><div class="kicker">WHO WE ARE</div><h1>About SAHUR<span style="color:var(--blue)">.</span></h1><p>More than just clothes. Made for your everyday mood.</p></div><section class="section"><h2>Wear your vibe.</h2><p style="max-width:600px;color:var(--muted);line-height:1.8">SAHUR is made for everyday expression — good fits, good energy, and pieces that feel like you.</p></section></div>
+</main>
+
+
+<section class="offer-marquee" aria-label="SAHUR special offer">
+  <div class="offer-marquee-inner">
+    <div class="offer-marquee-track" id="offerMarqueeTrack">
+      <span class="offer-marquee-copy">✦ SAHUR SPECIAL · Use code SAHUR20 · </span>
+      <span class="offer-marquee-copy" aria-hidden="true">✦ SAHUR SPECIAL · Use code SAHUR20 · </span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="about">
+  <div class="footer-inner">
+    <div><a href="#" class="wordmark">SAHUR</a><p>More than just clothes.<br>Made for your everyday mood.</p></div>
+    <div class="footer-links"><a href="#shop" data-page="shop">Shop</a><a href="#collections" data-page="collections">Collections</a><a href="#contact" data-page="about">Contact</a><a href="#about" data-page="about">About SAHUR</a></div>
+  </div>
+  <div class="copyright" id="contact">© 2026 SAHUR. ALL RIGHTS RESERVED. <span style="float:right">MADE WITH GOOD ENERGY.</span></div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+'use strict';
+
+let products=[
+ {id:1,name:"SAHUR Star Club Tee",type:"T-shirt",desc:"Oversized fit · White",colour:"#f4f4f1",price:950,comparePrice:null,category:"Graphic",tag:"New drop",image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85",details:"A relaxed everyday tee with a playful graphic mood. Designed for easy styling and all-day comfort."},
+ {id:2,name:"Everyday Heavy Tee",type:"T-shirt",desc:"Heavyweight · Black",colour:"#202020",price:890,comparePrice:null,category:"Essential",tag:"Bestseller",image:"https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=85",details:"A clean essential with a relaxed silhouette. An easy starting point for your everyday rotation."},
+ {id:3,name:"Good Energy Tee",type:"T-shirt",desc:"Oversized fit · White",colour:"#f4f4f1",price:990,comparePrice:null,category:"Graphic",tag:"Just in",image:"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=85",details:"A statement piece made to bring a little more personality to your daily fit."},
+ {id:4,name:"Daily Uniform Tee",type:"T-shirt",desc:"Relaxed fit · Stone",colour:"#b9b2a6",price:850,comparePrice:null,category:"Oversized",tag:"Easy wear",image:"https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=85",details:"A laid-back silhouette for repeat wear, simple styling and everyday plans."},
+ {id:5,name:"Orbit Graphic Tee",type:"T-shirt",desc:"Oversized fit · Black",colour:"#202020",price:1050,comparePrice:null,category:"Graphic",tag:"Limited feel",image:"https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=800&q=85",details:"A graphic-led tee with a confident streetwear feel and a relaxed cut."},
+ {id:6,name:"Core White Tee",type:"T-shirt",desc:"Heavyweight · White",colour:"#f4f4f1",price:890,comparePrice:null,category:"Essential",tag:"Core piece",image:"https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=85",details:"A wardrobe staple with a clean look, made to pair with just about anything."},
+ {id:7,name:"Off-Duty Tee",type:"T-shirt",desc:"Relaxed fit · Blue",colour:"#8dbce8",price:920,comparePrice:null,category:"Oversized",tag:"Fresh colour",image:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=85",details:"A relaxed tee for off-duty days, with a pop of colour in the rotation."},
+ {id:8,name:"Little Details Tee",type:"T-shirt",desc:"Oversized fit · Cream",colour:"#eee7d9",price:990,comparePrice:null,category:"Graphic",tag:"New",image:"https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=85",details:"Minimal from a distance, expressive up close. A versatile graphic-inspired piece."}
+];
+
+const SUPABASE_URL="https://lrxymoimmirmzmqsdxov.supabase.co";
+const SUPABASE_KEY="sb_publishable_U7BzpaRf9hQY5r5hCVtS3g_vxzEEUJf";
+const storeDb=window.supabase?.createClient(SUPABASE_URL,SUPABASE_KEY);
+let liveCategories=[],offers=[],cart=[],selectedProduct=null,selectedSize="M",activeFilter="All",appliedOffer=null,currentPage="home";
+let featuredProductIds=[];
+let displayDefaults={width:400,height:500,ratio:'4:5',fit:'cover'};
+const $=id=>document.getElementById(id);
+const money=n=>"৳"+Number(n||0).toLocaleString("en-BD");
+const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+
+function discountPercent(p){const compare=Number(p.comparePrice||0),price=Number(p.price||0);return compare>price&&compare>0?Math.round((compare-price)/compare*100):0}
+function priceMarkup(p){const pct=discountPercent(p);return `<div class="price-stack"><span class="price-current">${money(p.price)}</span>${pct?`<span class="price-compare">${money(p.comparePrice)}</span><span class="discount-badge">${pct}% OFF</span>`:''}</div>`}
+function safeDimension(value,fallback){
+  if(value===null||value===undefined||value==='')value=fallback;
+  if(typeof value==='number'&&Number.isFinite(value)&&value>0)return `${Math.round(value)}px`;
+  const v=String(value).trim();
+  if(/^\d+(?:\.\d+)?$/.test(v))return `${v}px`;
+  if(/^(?:\d+(?:\.\d+)?)(?:px|%|rem|vw|vh)$/.test(v))return v;
+  return `${Number(fallback)||400}px`;
+}
+function safeRatio(value,fallback='4:5'){
+  const raw=String(value||fallback).trim();
+  const match=raw.match(/^(\d+(?:\.\d+)?)\s*[:/]\s*(\d+(?:\.\d+)?)$/);
+  if(!match)return '4 / 5';
+  const a=Number(match[1]),b=Number(match[2]);
+  return a>0&&b>0&&a<10000&&b<10000?`${a} / ${b}`:'4 / 5';
+}
+function safeFit(value,fallback='cover'){const v=String(value||fallback).toLowerCase();return ['cover','contain'].includes(v)?v:fallback}
+function productBoxStyle(p){
+  const width=safeDimension(p.imageWidth,displayDefaults.width);
+  const height=safeDimension(p.imageHeight,displayDefaults.height);
+  const ratio=safeRatio(p.imageRatio||displayDefaults.ratio,displayDefaults.ratio);
+  const fit=safeFit(p.imageFit,displayDefaults.fit);
+  return `--card-box-width:${width};--card-box-height:${height};--card-box-ratio:${ratio};--card-image-fit:${fit};`;
+}
+function productCardHTML(p){
+  const image=escapeHtml(p.image||'');
+  const name=escapeHtml(p.name);
+  const desc=escapeHtml(p.desc||'');
+  const tag=escapeHtml(p.tag||'SAHUR');
+  const id=escapeHtml(p.id);
+  return `<article class="product-card" data-id="${id}" tabindex="0" aria-label="View ${name}"><div class="product-image" style="${productBoxStyle(p)}background:${escapeHtml(p.colour||'#e7e2d8')}"><img src="${image}" alt="${name}" loading="lazy"><span class="tag">${tag}</span></div><div class="product-info"><div><div class="product-name">${name}</div><div class="product-desc">${desc}</div></div>${priceMarkup(p)}</div></article>`;
+}
+function filteredProducts(){
+  const q=$('searchInput')?.value.trim().toLowerCase()||'';
+  return products.filter(p=>(activeFilter==='All'||p.category===activeFilter||p.type===activeFilter)&&(!q||(p.name+' '+p.desc+' '+p.category+' '+(p.type||'')).toLowerCase().includes(q)));
+}
+function renderProducts(){
+  const mount=$('productGrid');if(!mount)return;
+  const list=filteredProducts();
+  mount.innerHTML=list.length?list.map(productCardHTML).join(''):`<p class="empty">No pieces found. Check back soon.</p>`;
+}
+function renderHomeProducts(){
+  const mount=$('homeProductGrid');if(!mount)return;
+  const selected=featuredProductIds.map(id=>products.find(p=>String(p.id)===String(id))).filter(p=>p&&p.image);
+  mount.innerHTML=selected.length?selected.map(productCardHTML).join(''):`<div class="featured-empty">No featured products yet. Choose products in Admin Studio → Homepage builder → Featured products on Home.</div>`;
+}
+function showToast(msg){const t=$('toast');if(!t)return;t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2100)}
+function pageHash(page){
+  if(page==='product'&&selectedProduct)return `#product/${encodeURIComponent(String(selectedProduct.id))}`;
+  return ({home:'#home',shop:'#shop',collections:'#collections',cart:'#cart',about:'#about',product:'#product'})[page]||'#home';
+}
+function updateNavigationActive(page=currentPage){
+  document.querySelectorAll('#navLinks a[data-page]').forEach(link=>{
+    const isActive=page==='shop'
+      ? link.dataset.page==='shop'&&link.dataset.navFilter===activeFilter
+      : link.dataset.page===page;
+    link.classList.toggle('active',isActive);
+    if(isActive)link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+}
+function navigate(page,opts={}){
+  const valid=['home','shop','collections','product','cart','about'];
+  if(!valid.includes(page))page='home';
+  if(page==='product'&&!selectedProduct)page='home';
+  currentPage=page;
+  document.querySelectorAll('.page-view').forEach(v=>v.classList.toggle('active',v.dataset.view===page));
+  updateNavigationActive(page);
+  closeNavigationMenu();
+  if(opts.hash!==false){history.pushState({page,productId:selectedProduct?.id||null},'',pageHash(page));}
+  if(page==='cart')renderCartPage();
+  if(page==='shop')renderProducts();
+  if(page==='home')renderHomeProducts();
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function renderProductDetail(p){
+  selectedProduct=p;
+  const sizes=Array.isArray(p.sizes)&&p.sizes.length?p.sizes:['M','L','XL','XXL'];
+  selectedSize=sizes[0];
+  const gallery=(p.images||[]).filter(Boolean);
+  const mainImage=p.image||gallery[0]||'';
+  $('productDetailMount').innerHTML=`<div class="product-detail"><div><div class="detail-image" style="background:${escapeHtml(p.colour||'#eee9df')}"><img id="detailMainImage" src="${escapeHtml(mainImage)}" alt="${escapeHtml(p.name)}"></div>${gallery.length>1?`<div class="size-list" style="margin-top:12px;flex-wrap:wrap" id="detailGallery">${gallery.map((src,i)=>`<button type="button" class="size-btn ${i===0?'selected':''}" data-image="${escapeHtml(src)}" aria-label="View product image ${i+1}">${i+1}</button>`).join('')}</div>`:''}</div><div class="detail-copy"><div class="kicker">SAHUR / EVERYDAY DROP</div><h1>${escapeHtml(p.name)}</h1>${priceMarkup(p)}<p>${escapeHtml(p.details||p.desc||'')}</p><strong style="font-size:12px">SELECT SIZE</strong><div class="size-list" id="detailSizes">${sizes.map((size,i)=>`<button type="button" class="size-btn ${i===0?'selected':''}" data-size="${escapeHtml(size)}">${escapeHtml(size)}</button>`).join('')}</div><button class="primary-btn full" id="detailAdd" type="button">Add to bag ⟶</button><p>Free shipping on orders over ৳2000.</p></div></div>`;
+  $('detailSizes').addEventListener('click',e=>{const b=e.target.closest('[data-size]');if(!b)return;selectedSize=b.dataset.size;$('detailSizes').querySelectorAll('.size-btn').forEach(x=>x.classList.toggle('selected',x===b));});
+  const galleryMount=$('detailGallery');
+  if(galleryMount)galleryMount.addEventListener('click',e=>{const b=e.target.closest('[data-image]');if(!b)return;$('detailMainImage').src=b.dataset.image;galleryMount.querySelectorAll('.size-btn').forEach(x=>x.classList.toggle('selected',x===b));});
+  $('detailAdd').addEventListener('click',()=>{addToCart(selectedProduct.id,selectedSize);navigate('cart');});
+}
+function openProduct(id,opts={}){
+  const p=products.find(x=>String(x.id)===String(id));if(!p)return;
+  renderProductDetail(p);
+  navigate('product',opts);
+}
+function syncFromLocation(){
+  const raw=location.hash.replace(/^#/,'');
+  const [route,...rest]=raw.split('/');
+  if(route==='product'&&rest.length){
+    let id;try{id=decodeURIComponent(rest.join('/'));}catch{id=rest.join('/')}
+    const p=products.find(x=>String(x.id)===String(id));
+    if(p){renderProductDetail(p);navigate('product',{hash:false});return;}
+    navigate('home',{hash:false});return;
+  }
+  const map={cart:'cart',shop:'shop',collections:'collections',about:'about',home:'home'};
+  navigate(map[route]||'home',{hash:false});
+}
+window.addEventListener('popstate',syncFromLocation);
+
+function addToCart(id,size='M'){
+  const p=products.find(x=>String(x.id)===String(id));if(!p)return;
+  const found=cart.find(x=>String(x.id)===String(p.id)&&x.size===size);
+  if(found)found.qty++;else cart.push({...p,size,qty:1});
+  renderCart();showToast('Added to your bag ✦');
+}
+function cartSubtotal(){return cart.reduce((s,x)=>s+Number(x.price||0)*x.qty,0)}
+function eligibleSubtotal(offer){if(!offer)return 0;const eligible=offer.applies_to_category_id?cart.filter(x=>String(x.categoryId||'')===String(offer.applies_to_category_id)):cart;return eligible.reduce((sum,x)=>sum+x.price*x.qty,0)}
+function offerDiscount(offer,subtotal){if(!offer)return 0;const type=String(offer.discount_type||'').toLowerCase(),value=Number(offer.discount_value||0);if(type.includes('percent'))return Math.min(subtotal,subtotal*value/100);if(type.includes('fixed')||type.includes('amount'))return Math.min(subtotal,value);return 0}
+function currentDiscount(){return offerDiscount(appliedOffer,eligibleSubtotal(appliedOffer))}
+function renderCart(){const count=cart.reduce((s,x)=>s+x.qty,0);$('cartCount').textContent=count;}
+function renderCartPage(){
+  const mount=$('cartPageMount');if(!mount)return;
+  const subtotal=cartSubtotal(),discount=currentDiscount(),total=Math.max(0,subtotal-discount);
+  mount.innerHTML=`<div class="cart-page"><div class="cart-page-items">${cart.length?cart.map(x=>`<div class="cart-row"><img src="${escapeHtml(x.image)}" alt="${escapeHtml(x.name)}"><div><strong>${escapeHtml(x.name)}</strong><small>Size: ${escapeHtml(x.size)} · ${money(x.price)}</small><div class="qty"><button type="button" data-qty="-1" data-id="${escapeHtml(x.id)}" data-size="${escapeHtml(x.size)}" aria-label="Decrease quantity">−</button><span>${x.qty}</span><button type="button" data-qty="1" data-id="${escapeHtml(x.id)}" data-size="${escapeHtml(x.size)}" aria-label="Increase quantity">+</button></div></div><strong>${money(x.price*x.qty)}</strong></div>`).join(''):`<div class="page-empty"><h2>Your bag is empty.</h2><p>Find something good for your everyday rotation.</p><button class="primary-btn" type="button" data-go-shop>Explore the shop ⟶</button></div>`}</div><aside class="order-summary"><h2>Order summary</h2><div class="summary-line"><span>Subtotal</span><strong>${money(subtotal)}</strong></div>${discount?`<div class="summary-line"><span>Coupon discount</span><strong>−${money(discount)}</strong></div>`:''}<div class="coupon-box"><label for="couponInput">HAVE A COUPON?</label><div class="coupon-entry"><input id="couponInput" placeholder="Enter coupon code" value="${escapeHtml(appliedOffer?.code||'')}"><button type="button" id="applyCoupon">APPLY</button></div><p class="coupon-message ${appliedOffer?'success':''}" id="couponMessage">${appliedOffer?`Coupon ${escapeHtml(appliedOffer.code)} applied.`:'Enter a valid coupon code to get your discount.'}</p></div><div class="summary-line summary-total"><span>Total</span><strong>${money(total)}</strong></div><button class="primary-btn full" type="button" id="checkoutBtn" ${cart.length?'':'disabled'}>Continue to checkout ⟶</button><p style="font-size:10px;color:var(--muted);line-height:1.5">Shipping and payment details will be confirmed at checkout.</p></aside></div>`;
+  mount.querySelectorAll('[data-qty]').forEach(b=>b.addEventListener('click',()=>{
+    const item=cart.find(x=>String(x.id)===String(b.dataset.id)&&x.size===b.dataset.size);if(!item)return;
+    item.qty+=Number(b.dataset.qty);if(item.qty<=0)cart=cart.filter(x=>x!==item);
+    if(appliedOffer&&!cart.length)appliedOffer=null;renderCart();renderCartPage();
+  }));
+  $('applyCoupon')?.addEventListener('click',applyCoupon);
+  mount.querySelector('[data-go-shop]')?.addEventListener('click',()=>navigate('shop'));
+  $('checkoutBtn')?.addEventListener('click',()=>showToast('Checkout is not connected yet. Your bag is saved on this page.'));
+}
+function applyCoupon(){
+  const input=$('couponInput'),message=$('couponMessage');if(!input||!message)return;
+  const code=input.value.trim().toUpperCase(),now=Date.now();
+  const offer=offers.find(o=>String(o.code||'').toUpperCase()===code&&o.is_active!==false&&(!o.starts_at||new Date(o.starts_at).getTime()<=now)&&(!o.expires_at||new Date(o.expires_at).getTime()>now));
+  if(!offer){appliedOffer=null;renderCartPage();const m=$('couponMessage');if(m){m.className='coupon-message error';m.textContent='That coupon is invalid, inactive, or expired.';}return;}
+  const amount=offerDiscount(offer,eligibleSubtotal(offer));
+  if(amount<=0){appliedOffer=null;message.className='coupon-message error';message.textContent='This coupon could not be applied to your current order.';return;}
+  appliedOffer=offer;renderCartPage();const m=$('couponMessage');if(m){m.className='coupon-message success';m.textContent=`${offer.code} applied — you saved ${money(amount)}.`;}showToast('Coupon applied ✦');
+}
+
+function closeNavigationMenu(){
+  const links=$('navLinks'),toggle=$('menuToggle');
+  if(links)links.classList.remove('open');
+  if(toggle)toggle.setAttribute('aria-expanded','false');
+}
+function setNavigationMenuOpen(open){
+  const links=$('navLinks'),toggle=$('menuToggle');if(!links||!toggle)return;
+  links.classList.toggle('open',Boolean(open));
+  toggle.setAttribute('aria-expanded',String(Boolean(open)));
+}
+function renderCategoryNavigation(){
+  const mount=$('navLinks');if(!mount)return;
+  const fallback=['T-shirt','Hoodie','Shirt','Sweatshirt'].map(name=>({name}));
+  const categories=liveCategories.length?liveCategories:fallback;
+  const items=[
+    '<a href=\"#home\" data-page=\"home\">Home</a>',
+    ...categories.map(category=>{
+      const name=String(category.name||'').trim();if(!name)return '';
+      return `<a href=\"#shop\" data-page=\"shop\" data-nav-filter=\"${escapeHtml(name)}\">${escapeHtml(name)}</a>`;
+    }).filter(Boolean),
+    '<a href=\"#collections\" data-page=\"collections\">Collections</a>'
+  ];
+  mount.innerHTML=items.join('');
+  updateNavigationActive(currentPage);
+}
+
+function handleProductGridClick(e){const card=e.target.closest('[data-id]');if(card)openProduct(card.dataset.id);}
+$('productGrid').addEventListener('click',handleProductGridClick);
+$('homeProductGrid').addEventListener('click',handleProductGridClick);
+$('productGrid').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-id]')){e.preventDefault();openProduct(e.target.dataset.id);}});
+$('homeProductGrid').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-id]')){e.preventDefault();openProduct(e.target.dataset.id);}});
+$('filters').addEventListener('click',e=>{
+  const b=e.target.closest('[data-filter]');if(!b)return;
+  activeFilter=b.dataset.filter;
+  document.querySelectorAll('#filters .filter').forEach(x=>x.classList.toggle('active',x===b));
+  renderProducts();
+});
+
+$('cartToggle').addEventListener('click',()=>navigate('cart'));
+$('searchToggle').addEventListener('click',()=>{
+  $('searchBox').classList.toggle('show');
+  if($('searchBox').classList.contains('show'))$('searchInput').focus();
+  if(currentPage!=='shop')navigate('shop');
+});
+$('searchInput').addEventListener('input',()=>{if(currentPage!=='shop')navigate('shop');renderProducts();});
+$('menuToggle').addEventListener('click',()=>setNavigationMenuOpen(!$('navLinks').classList.contains('open')));
+$('navLinks').addEventListener('click',e=>{
+  const link=e.target.closest('a[data-page]');if(!link)return;e.preventDefault();
+  if(link.dataset.navFilter){activeFilter=link.dataset.navFilter;document.querySelectorAll('#filters .filter').forEach(x=>x.classList.toggle('active',x.dataset.filter===activeFilter));}
+  navigate(link.dataset.page||'home');
+});
+// A tap anywhere outside the menu closes it without affecting the tapped control.
+document.addEventListener('click',e=>{
+  const links=$('navLinks'),toggle=$('menuToggle');
+  if(!links?.classList.contains('open'))return;
+  if(links.contains(e.target)||toggle?.contains(e.target))return;
+  closeNavigationMenu();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNavigationMenu();});
+document.querySelectorAll('a[data-page]').forEach(a=>{
+  if(a.closest('#navLinks'))return;
+  a.addEventListener('click',e=>{e.preventDefault();navigate(a.dataset.page||'home');});
+});
+document.querySelectorAll('a[href="#shop"]').forEach(a=>{
+  if(a.dataset.page)return;
+  a.addEventListener('click',e=>{if(a.getAttribute('href')!=='#shop')return;e.preventDefault();navigate('shop');});
+});
+document.querySelectorAll('a[href="#collections"]').forEach(a=>{
+  if(a.dataset.page)return;
+  a.addEventListener('click',e=>{if(a.getAttribute('href')!=='#collections')return;e.preventDefault();navigate('collections');});
+});
+document.querySelectorAll('.wordmark').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();navigate('home');}));
+
+function loadRatioAndDimensionSettings(settings){
+  const display=settings.display_defaults&&typeof settings.display_defaults==='object'?settings.display_defaults:{};
+  displayDefaults={
+    width:Number(display.width)>0?Number(display.width):400,
+    height:Number(display.height)>0?Number(display.height):500,
+    ratio:safeRatio(display.ratio||'4:5'),
+    fit:safeFit(display.fit||'cover')
+  };
+  const root=document.documentElement.style;
+  root.setProperty('--product-box-width',safeDimension(displayDefaults.width,400));
+  root.setProperty('--product-box-height',safeDimension(displayDefaults.height,500));
+  root.setProperty('--product-box-ratio',safeRatio(displayDefaults.ratio));
+  root.setProperty('--product-image-fit',safeFit(displayDefaults.fit));
+}
+async function loadStorefrontData(){
+  if(!storeDb){showToast('Store connection could not start.');return;}
+  try{
+    const [catRes,prodRes,sectionRes,settingRes,offerRes]=await Promise.all([
+      storeDb.from('sahur_categories').select('id,name,sort_order').eq('is_active',true).order('sort_order'),
+      storeDb.from('sahur_products').select('*,sahur_categories(id,name),sahur_product_images(image_url,sort_order)').eq('status','published').gt('stock',0).order('created_at',{ascending:false}),
+      storeDb.from('sahur_homepage_sections').select('*').eq('is_visible',true).order('sort_order'),
+      storeDb.from('sahur_store_settings').select('setting_key,setting_value'),
+      storeDb.from('sahur_offers').select('title,code,discount_type,discount_value,applies_to_category_id,starts_at,expires_at,is_active').eq('is_active',true).order('created_at',{ascending:false})
+    ]);
+    for(const result of [catRes,prodRes,sectionRes,settingRes,offerRes])if(result.error)throw result.error;
+    liveCategories=catRes.data||[];offers=offerRes.data||[];
+    renderCategoryNavigation();
+    const settings=Object.fromEntries((settingRes.data||[]).map(x=>[x.setting_key,x.setting_value]));
+    loadRatioAndDimensionSettings(settings);
+    const featured=settings.homepage_featured_products;
+    featuredProductIds=Array.isArray(featured)?featured.map(String):Array.isArray(featured?.product_ids)?featured.product_ids.map(String):[];
+    products=(prodRes.data||[]).map(p=>{
+      const imgs=(p.sahur_product_images||[]).sort((a,b)=>(a.sort_order||0)-(b.sort_order||0));
+      const category=p.sahur_categories?.name||'T-shirt';
+      return {
+        id:p.id,name:p.name,type:category,category,categoryId:p.category_id||p.sahur_categories?.id,
+        desc:[...(Array.isArray(p.colours)?p.colours:[]),...(Array.isArray(p.sizes)?p.sizes:[])].join(' · ')||'SAHUR collection',
+        colour:'#eee9df',price:Number(p.price||0),comparePrice:Number(p.compare_at_price??p.compare_price??p.compare??0)||null,
+        tag:Number(p.stock||0)<=3?'Low stock':'SAHUR',image:imgs[0]?.image_url||p.image_url||p.image||'',images:imgs.map(x=>x.image_url).filter(Boolean),
+        details:p.description||'',sizes:Array.isArray(p.sizes)?p.sizes:[],imageWidth:p.image_width??displayDefaults.width,
+        imageHeight:p.image_height??displayDefaults.height,imageRatio:p.aspect_ratio||displayDefaults.ratio,imageFit:safeFit(p.image_fit||displayDefaults.fit)
+      };
+    }).filter(p=>p.image);
+    if(liveCategories.length){
+      $('filters').innerHTML='<button type="button" class="filter active" data-filter="All">All pieces</button>'+liveCategories.map(c=>`<button type="button" class="filter" data-filter="${escapeHtml(c.name)}">${escapeHtml(c.name)}</button>`).join('');
+      activeFilter='All';
+    }
+    const now=Date.now(),liveOffer=offers.find(o=>(!o.starts_at||new Date(o.starts_at).getTime()<=now)&&(!o.expires_at||new Date(o.expires_at).getTime()>now));
+    if(liveOffer){
+      const offerText=`✦ ${escapeHtml(liveOffer.title)} · Use code ${escapeHtml(liveOffer.code)} · `;
+      const announcement=document.querySelector('.announcement');
+      if(announcement)announcement.innerHTML=`<span>✦</span>${escapeHtml(liveOffer.title)} · Use code ${escapeHtml(liveOffer.code)}`;
+      const track=$('offerMarqueeTrack');
+      if(track)track.innerHTML=`<span class="offer-marquee-copy">${offerText}</span><span class="offer-marquee-copy" aria-hidden="true">${offerText}</span>`;
+    }
+    const promo=(sectionRes.data||[]).find(x=>String(x.section_type).toLowerCase().includes('promo'));
+    if(promo){
+      const h=document.querySelector('.promo h2'),p=document.querySelector('.promo p'),a=document.querySelector('.promo a');
+      if(h)h.textContent=promo.title||h.textContent;if(p)p.textContent=promo.body||p.textContent;
+      if(a&&promo.button_label){a.textContent=promo.button_label;a.href=promo.target_url||'#shop';}
+    }
+    if(settings.store_identity?.store)document.querySelectorAll('.wordmark').forEach(x=>x.textContent=settings.store_identity.store);
+    renderProducts();renderHomeProducts();renderCart();
+    if(currentPage==='cart')renderCartPage();
+    // Handle a product deep-link after live products have finished loading.
+    if(location.hash.startsWith('#product/'))syncFromLocation();
+    if(!products.length)showToast('New pieces are coming soon.');
+  }catch(error){
+    console.error('SAHUR storefront connection:',error);
+    showToast('Could not load the live collection. Please refresh.');
+  }
+}
+
+renderCategoryNavigation();
+renderProducts();renderHomeProducts();renderCart();
+loadStorefrontData();
+syncFromLocation();
+</script>
+</body>
+</html>
